@@ -3,7 +3,8 @@
 var page=document.body.getAttribute('data-page');
 var CALL='https://calendly.com/flaventura12/the-good-space-call-conoscitiva';
 var LOGO='https://images.squarespace-cdn.com/content/v1/6536a2c95c35ec2111c2f2e1/523e4642-6a30-42cb-b07a-d14bdbabb945/LOGOTIPOS_THEGOODSPACE_PRINCIPAL.png?format=750w';
-var header='<div class="todo-banner">Sito in costruzione · versione di prova. Le parti evidenziate in giallo sono ancora da decidere.</div>'+
+var css='<style>.nav a.btn,.nav a.btn:hover{color:#fff}</style>';
+var header=css+'<div class="todo-banner">Sito in costruzione · versione di prova. Le parti evidenziate in giallo sono ancora da decidere.</div>'+
 '<header class="site-header"><div class="wrap">'+
 '<a class="logo" href="index.html" aria-label="The Good Space, home"><img src="'+LOGO+'" alt="The Good Space"></a>'+
 '<button class="menu-toggle" aria-label="Apri il menu" aria-expanded="false">☰</button>'+
