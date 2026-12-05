@@ -12,29 +12,61 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // Titoli: se ci sono due frasi, la seconda va a capo (tranne i titoli con class="nobr")
+  // Titoli: se ci sono due frasi, la seconda va a capo solo se ognuna sta su una riga
   document.querySelectorAll('h1:not(.nobr), h2:not(.nobr)').forEach(function (h) {
     var walker = document.createTreeWalker(h, NodeFilter.SHOW_TEXT);
     var nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(function (t) {
       var parts = t.textContent.split(/([.?!…]["”’]?)\s+(?=\S)/);
+      var mk = function () { var sp = document.createElement('span'); sp.className = 'tbr'; sp.textContent = ' '; return sp; };
       if (parts.length > 1) {
         var frag = document.createDocumentFragment();
         for (var i = 0; i < parts.length; i += 2) {
           frag.appendChild(document.createTextNode(parts[i] + (parts[i + 1] || '')));
-          if (i + 2 < parts.length) frag.appendChild(document.createElement('br'));
+          if (i + 2 < parts.length) frag.appendChild(mk());
         }
+        var last = frag.lastChild;
         t.parentNode.replaceChild(frag, t);
+        t = last;
       }
-      var next = t.nextSibling;
-      if (/[.?!…]["”’]?\s+$/.test(t.textContent) && t.parentNode && next && next.nodeName !== 'BR') {
-        t.parentNode.insertBefore(document.createElement('br'), next);
+      var m = t.textContent.match(/[.?!…]["”’]?(\s+)$/);
+      if (m && t.parentNode && t.nextSibling) {
+        t.textContent = t.textContent.slice(0, -m[1].length);
+        t.parentNode.insertBefore(mk(), t.nextSibling);
       }
     });
-    // evita due a capo di fila
-    h.querySelectorAll('br + br').forEach(function (b) { b.remove(); });
+    h.querySelectorAll('br').forEach(function (b) { b.remove(); });
   });
+  function linesOf(range) {
+    var tops = [];
+    Array.prototype.forEach.call(range.getClientRects(), function (r) {
+      if (r.width < 2) return;
+      if (!tops.some(function (t) { return Math.abs(t - r.top) < r.height * 0.5; })) tops.push(r.top);
+    });
+    return tops.length;
+  }
+  function fitTitles() {
+    document.querySelectorAll('h1, h2').forEach(function (h) {
+      var brs = h.querySelectorAll('.tbr');
+      if (!brs.length) return;
+      brs.forEach(function (b) { b.classList.add('on'); });
+      var ok = true, start = null;
+      var list = Array.prototype.slice.call(brs).concat([null]);
+      list.forEach(function (b) {
+        var r = document.createRange();
+        if (start) r.setStartAfter(start); else r.setStart(h, 0);
+        if (b) r.setEndBefore(b); else r.setEnd(h, h.childNodes.length);
+        if (linesOf(r) > 1) ok = false;
+        start = b;
+      });
+      if (!ok) brs.forEach(function (b) { b.classList.remove('on'); });
+    });
+  }
+  fitTitles();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitTitles);
+  var rt;
+  window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(fitTitles, 150); });
 
   // Tappe del percorso: struttura
   document.querySelectorAll('.step').forEach(function (s) {
