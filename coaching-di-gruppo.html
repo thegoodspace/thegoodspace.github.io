@@ -19,12 +19,21 @@
 .prices .price-box h3{margin-top:0}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:1.4rem 0 0;padding:0;list-style:none;font-size:.95rem}
 .facts li::before{content:"· ";color:var(--lilac-deep)}
+.page-hero,#iscriviti{position:relative;overflow:hidden}
+.flower{position:absolute;pointer-events:none;z-index:0}
+.page-hero .narrow,#iscriviti .narrow{position:relative;z-index:1}
+.flower--a{width:110px;top:8%;right:6%;transform:rotate(12deg)}
+.flower--b{width:56px;bottom:10%;right:16%;transform:rotate(-8deg)}
+.flower--c{width:90px;top:10%;left:5%;transform:rotate(-14deg)}
+.flower--d{width:48px;bottom:12%;right:7%}
+@media (max-width:760px){.flower--a{width:64px;top:3%;right:4%}.flower--b,.flower--c{display:none}.flower--d{width:40px}}
 @media (max-width:760px){.prices{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-page="coaching-di-gruppo.html">
 <main>
 <section class="page-hero">
+<img class="flower flower--a" src="img/fiore.svg" alt=""><img class="flower flower--b" src="img/fiore.svg" alt="">
 <div class="narrow">
 <span class="eyebrow">Percorso di gruppo online · dal 24 febbraio 2027</span>
 <h1>Unstuck. <em>Il passo che rimandi, partendo dal corpo.</em></h1>
@@ -182,6 +191,7 @@
 </section>
 
 <section class="section section--dark" id="iscriviti">
+<img class="flower flower--c" src="img/fiore.svg" alt=""><img class="flower flower--d" src="img/fiore.svg" alt="">
 <div class="narrow center">
 
 <div data-phase="waitlist">
