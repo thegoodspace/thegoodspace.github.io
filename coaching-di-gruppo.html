@@ -3,127 +3,258 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coaching di gruppo · The Good Space</title>
-<meta name="description" content="Sei incontri online in un piccolo gruppo di persone sulla tua stessa soglia. Prima edizione febbraio 2027.">
+<title>Unstuck · percorso di gruppo online · The Good Space</title>
+<meta name="description" content="Unstuck: sei settimane di coaching somatico in piccolo gruppo online, per fare finalmente il passo che rimandi. Dal 24 febbraio 2027, il mercoledì alle 19, massimo 6 persone.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=7">
+<style>
+[hidden]{display:none!important}
+.form textarea,.form select{flex:1 1 100%;padding:.95em 1.3em;border-radius:22px;border:2px solid transparent;background:var(--white);font:inherit;font-size:.95rem;color:var(--text);transition:border-color .25s}
+.form textarea{min-height:110px;resize:vertical}
+.form textarea:focus,.form select:focus{outline:none;border-color:var(--lilac)}
+.form label{flex:1 1 100%;text-align:left;font-size:.95rem;margin-top:.6rem}
+.form--apply input{flex:1 1 100%}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:2.5rem}
+.prices .price-box h3{margin-top:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:1.4rem 0 0;padding:0;list-style:none;font-size:.95rem}
+.facts li::before{content:"· ";color:var(--lilac-deep)}
+@media (max-width:760px){.prices{grid-template-columns:1fr}}
+</style>
 </head>
 <body data-page="coaching-di-gruppo.html">
 <main>
 <section class="page-hero">
 <div class="narrow">
-<span class="eyebrow">Coaching di gruppo · prima edizione febbraio 2027</span>
-<h1>Ognuno il proprio salto, <em>ma insieme.</em></h1>
-<p class="lead"><strong><span class="todo">[nome del percorso di gruppo]</span></strong> è un percorso online di sei incontri, in un piccolo gruppo di persone che stanno sulla tua stessa soglia: sentono che è il momento di cambiare, ma non riescono ancora a muoversi.</p>
-<p>Prima edizione: febbraio 2027. <strong>Da 4 a 8 posti.</strong></p>
-<div class="btns"><a class="btn" href="#lista">Entra in lista d’attesa</a></div>
+<span class="eyebrow">Percorso di gruppo online · dal 24 febbraio 2027</span>
+<h1>Unstuck. <em>Il passo che rimandi, partendo dal corpo.</em></h1>
+<p class="lead">Sei settimane di coaching somatico in un piccolo gruppo, per chi sente da tempo che qualcosa deve cambiare ma continua a rimandare. <strong>Non per pensarci ancora, ma per fare finalmente il primo passo.</strong></p>
+<ul class="facts"><li>6 incontri live online</li><li>il mercoledì alle 19</li><li>dal 24 febbraio al 31 marzo</li><li>massimo 6 persone</li></ul>
+<div class="btns">
+<a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a>
+<a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a>
+<a class="btn btn--ghost" href="https://calendly.com/flaventura12/the-good-space-call-conoscitiva?utm_source=sito&amp;utm_medium=landing&amp;utm_campaign=unstuck" target="_blank" rel="noopener">Prenota una call</a>
+</div>
 </div>
 </section>
+
 <section class="section section--alt">
 <div class="narrow">
 <span class="eyebrow">Ti riconosci?</span>
-<h2>Ti sembra di essere l’unic* ferm* sulla soglia?</h2>
-<p>Intorno a te tutti sembrano sapere dove stanno andando. Chi cambia lavoro, chi si trasferisce, chi “ce l’ha fatta”. E tu sei ancora lì, a ripeterti che prima o poi ti muoverai.</p>
-<p class="big-line">Non sei l’unic*. <span class="highlight">Sei solo una delle tante persone che non ne parlano.</span></p>
+<h2>Sai cosa vorresti cambiare. <em>Eppure resti ferm*.</em></h2>
+<p>Un lavoro che non ti somiglia più, una città, una relazione, un progetto che aspetta nel cassetto. Ci hai pensato in tutti i modi: liste di pro e contro, conversazioni infinite, “dopo l’estate”, “prima metto da parte qualche soldo”. E intanto il tempo passa.</p>
+<p class="big-line">Non è pigrizia. <span class="highlight">È il tuo sistema nervoso che ti protegge da ciò che non conosce.</span></p>
 </div>
 </section>
+
+<section class="section">
+<div class="narrow">
+<span class="eyebrow">Perché rimandi</span>
+<h2>Il problema non è la testa. <em>È la sicurezza.</em></h2>
+<p>Il cervello ha un compito prima di tutti gli altri: tenerti al sicuro. Per lui ciò che è nuovo e incerto è un potenziale pericolo, anche quando è proprio ciò che desideri. Così il corpo si mette in allerta, e l’allerta si traveste da “ottime ragioni” per aspettare.</p>
+<p>Per questo pensarci di più non ti sposta. <strong>Prima serve creare sicurezza nel corpo. Solo allora puoi sentire cosa vuoi davvero, e scegliere.</strong></p>
+<p>E c’è un’altra cosa. Lo psicologo Hal Hershfield ha mostrato che spesso trattiamo il nostro “io” del futuro quasi come uno sconosciuto: più ci sembra lontano, meno scegliamo in funzione sua. <span class="highlight">Il salto non è diventare un’altra persona. È rendere familiare quella che vuoi diventare.</span></p>
+</div>
+</section>
+
 <section class="photo-band">
 <div class="photo-band__bg" style="background-image:url('img/gruppo-pratica.jpg');background-position:center 60%"></div>
 <div class="wrap"><div class="pill"><span class="eyebrow">Perché in gruppo</span>
-<h2>Quando lo senti dire da qualcun altro, <em>ti senti meno sol*.</em></h2>
-<p>Ascoltare un’altra persona raccontare la tua stessa paura ha un effetto potente: <span class="highlight">smetti di pensare che il problema sia tu.</span> Essere vist* da altri, senza giudizio, è già una forma di regolazione: il sistema nervoso si calma anche grazie alla presenza delle persone giuste.</p>
-<p>E c’è un’altra cosa che il gruppo ti dà: qualcuno che ti aspetta. Ogni settimana scegli un piccolo impegno e lo dici ad alta voce davanti agli altri. All’incontro dopo lo riguardiamo insieme. Non per giudicarti, ma perché <strong>quando qualcuno ti aspetta, il passo lo fai.</strong> E piano piano impari a mantenere le promesse che fai a te stess*.</p></div></div>
+<h2>Quando qualcuno ti aspetta, <em>il passo lo fai.</em></h2>
+<p>Ascoltare un’altra persona raccontare la tua stessa paura ha un effetto potente: <span class="highlight">smetti di pensare che il problema sia tu.</span> Essere vist* da altri, senza giudizio, è già una forma di regolazione.</p>
+<p>E ogni settimana scegli un piccolo impegno, lo dici ad alta voce davanti al gruppo e all’incontro dopo lo riguardiamo insieme. In più hai un* compagn* di percorso con cui sentirti durante la settimana. <strong>Piano piano impari a mantenere le promesse che fai a te stess*.</strong></p></div></div>
 </section>
-<section class="section section--violet">
-<div class="wrap split split--top">
-<div>
-<span class="eyebrow">Come funziona</span>
-<h2>Sei settimane, un piccolo gruppo.</h2>
-<ul class="check-list">
-<li>6 incontri online da 90 min, uno a settimana, di sera <span class="todo">[giorno da definire]</span></li>
-<li>Un piccolo gruppo, da 4 a 8 persone</li>
-<li>In ogni incontro: coaching, pratiche di esplorazione interiore e condivisione</li>
-<li>Una pratica breve da portare nella settimana</li>
-</ul>
-</div>
-<div class="price-box">
-<div class="card__tag"><span class="todo">[nome del percorso di gruppo]</span></div>
-<div class="price">359 €<small><span class="todo">prezzo da confermare</span></small></div>
-<p style="margin-top:1.2rem">Chi è in lista d’attesa: <span class="todo">[vantaggio da decidere: posto garantito e prezzo ridotto]</span></p>
-<a class="btn" href="#lista">Entra in lista d’attesa</a>
-</div>
-</div>
-</section>
+
 <section class="section">
 <div class="narrow">
 <span class="eyebrow">Le sei settimane</span>
-<h2>Un piano alla volta, insieme.</h2>
-<p>Il percorso attraversa i quattro piani del metodo: Regolazione, Decodifica, Visione e Direzione. Si intrecciano di continuo, ma <strong>ogni settimana uno è al centro.</strong></p>
-<div class="steps"><div class="step"><div class="step__num">1</div><div><h3>Ci conosciamo</h3><div class="step__sub"><span class="phase">Regolazione</span><span class="tagline">dall’allerta alla sicurezza</span></div><p>Ci conosciamo e diamo un nome alla soglia su cui ognun* di noi si trova. Costruiamo insieme le regole del gruppo, perché sia uno spazio sicuro e senza giudizio. Impari a riconoscere in che stato è il tuo sistema nervoso e le prime pratiche per tornare al sicuro, da sol* e insieme agli altri.</p><p class="tools">Strumenti: respiro, radicamento, co-regolazione in gruppo, una pratica breve per la settimana.</p></div></div><div class="step"><div class="step__num">2</div><div><h3>Leggere i segnali</h3><div class="step__sub"><span class="phase">Decodifica</span><span class="tagline">dal rumore ai segnali</span></div><p>Ansia, tensione, stanchezza, irrequietezza: guardiamo cosa succede nel corpo quando pensi al cambiamento. Impari a leggere questi segnali invece di combatterli, e scopri che spesso le altre persone sentono le stesse cose.</p><p class="tools">Strumenti: esplorazione delle sensazioni, domande somatiche, journaling, condivisione a coppie.</p></div></div><div class="step"><div class="step__num">3</div><div><h3>Dialogo interiore</h3><div class="step__sub"><span class="phase">Decodifica</span><span class="tagline">incontriamo le tue parti protettive</span></div><p>Mettiamo sul tavolo le ottime ragioni per aspettare: i soldi, il tempo, “non è il momento”. Le guardiamo una per una e incontriamo le parti di te che tirano il freno, per scoprire cosa stanno proteggendo.</p><p class="tools">Strumenti: dialogo con le parti, journaling, esercizi in gruppo per distinguere la paura da un no vero.</p></div></div><div class="step"><div class="step__num">4</div><div><h3>La tua versione futura</h3><div class="step__sub"><span class="phase">Visione</span><span class="tagline">dal “non so cosa voglio” al sentirlo nel corpo</span></div><p>Diamo forma a ciò che desideri, anche se oggi sai solo cosa non vuoi più. Dai un nome ai tuoi valori, incontri il te del futuro e inizi a renderlo familiare nel corpo.</p><p class="tools">Strumenti: visualizzazione guidata, valori, movimento e danza, journaling.</p></div></div><div class="step"><div class="step__num">5</div><div><h3>Il primo passo</h3><div class="step__sub"><span class="phase">Direzione</span><span class="tagline">dal “poi vediamo” all’azione</span></div><p>Trasformiamo la visione futura in un passo piccolo e concreto, sostenibile per il tuo corpo e per la tua vita. Lo dici ad alta voce davanti al gruppo, e lo fai entro l’incontro dopo.</p><p class="tools">Strumenti: scelta incarnata (sentire un sì e un no nel corpo), micro-azioni, impegno condiviso.</p></div></div><div class="step"><div class="step__num">6</div><div><h3>Saltare insieme</h3><div class="step__sub"><span class="phase">Tutti e quattro</span><span class="tagline">i quattro piani insieme</span></div><p>Raccontiamo cosa è successo: i passi fatti, quelli difficili, cosa è cambiato dentro e fuori. Ti porti a casa la tua cassetta degli attrezzi e i prossimi passi, e chiudiamo il cerchio insieme.</p><p class="tools">Strumenti: integrazione, pratiche per continuare da sol*, un momento di chiusura condiviso.</p></div></div></div>
+<h2>Un piano alla volta, fino al primo passo.</h2>
+<p>Il percorso segue i quattro piani del mio metodo: Regolazione, Decodifica, Visione e Direzione. <strong>Ogni settimana uno è al centro.</strong></p>
+<div class="steps">
+<div class="step"><div class="step__num">1</div><div><h3>Il punto di partenza</h3><div class="step__sub"><span class="phase">Regolazione</span><span class="tagline">dall’allerta alla sicurezza</span></div><p>Ci conosciamo e diamo un nome alla soglia su cui ognun* di noi si trova. Impari a riconoscere in che stato è il tuo sistema nervoso e ricevi la pratica quotidiana di 10 minuti per tornare al sicuro.</p><p class="tools">Strumenti: respiro, radicamento, co-regolazione in gruppo.</p></div></div>
+<div class="step"><div class="step__num">2</div><div><h3>Perché rimandi</h3><div class="step__sub"><span class="phase">Regolazione → Decodifica</span><span class="tagline">dal rumore ai segnali</span></div><p>Guardiamo cosa succede nel corpo quando pensi al cambiamento. Impari a leggere ansia, tensione e stanchezza invece di combatterle, e a riconoscere quando la paura si traveste da buon senso.</p><p class="tools">Strumenti: esplorazione delle sensazioni, domande somatiche, journaling.</p></div></div>
+<div class="step"><div class="step__num">3</div><div><h3>Le voci che frenano</h3><div class="step__sub"><span class="phase">Decodifica</span><span class="tagline">incontriamo le parti protettive</span></div><p>Mettiamo sul tavolo le ragioni per aspettare e incontriamo le parti di te che tirano il freno, per scoprire cosa stanno proteggendo. Impari a distinguere la paura da un no vero.</p><p class="tools">Strumenti: dialogo con le parti, journaling, esercizi in coppia.</p></div></div>
+<div class="step"><div class="step__num">4</div><div><h3>La persona che vuoi diventare</h3><div class="step__sub"><span class="phase">Visione</span><span class="tagline">dal “non so cosa voglio” al sentirlo nel corpo</span></div><p>Dai un nome ai 3 valori che guidano le tue scelte e incontri la persona che vuoi diventare, finché smette di essere un’estranea e diventa familiare.</p><p class="tools">Strumenti: visualizzazione guidata, valori, movimento, journaling.</p></div></div>
+<div class="step"><div class="step__num">5</div><div><h3>Decidere e agire</h3><div class="step__sub"><span class="phase">Direzione</span><span class="tagline">dal “poi vediamo” all’azione</span></div><p>Trasformi la visione in un passo concreto e sostenibile. Prepari un piano “se… allora” per quando arriva la paura (le intenzioni di implementazione studiate da Peter Gollwitzer), lo dici davanti al gruppo e lo fai.</p><p class="tools">Strumenti: scelta incarnata (sentire il sì e il no nel corpo), piano “se… allora”, impegno condiviso.</p></div></div>
+<div class="step"><div class="step__num">6</div><div><h3>Continuare da sol*</h3><div class="step__sub"><span class="phase">Tutti e quattro</span><span class="tagline">i quattro piani insieme</span></div><p>Raccontiamo i passi fatti e cosa è cambiato. Costruisci il tuo piano per i 90 giorni dopo e sai cosa fare quando la paura torna. Perché tornerà, ed è normale.</p><p class="tools">Strumenti: integrazione, piano dei 90 giorni, pratiche per continuare da sol*.</p></div></div>
+</div>
 <div class="btns"><a class="link-arrow" href="approccio.html">Scopri il mio approccio</a></div>
 </div>
 </section>
+
+<section class="section section--violet">
+<div class="wrap">
+<span class="eyebrow">Cosa è incluso e quanto costa</span>
+<h2>Due formule, lo stesso percorso.</h2>
+<ul class="check-list">
+<li>6 incontri live online da 90 minuti, il mercoledì alle 19, dal 24 febbraio al 31 marzo</li>
+<li>Un workbook con teoria ed esercizi per ogni settimana</li>
+<li>Una pratica quotidiana di 10 minuti e le pratiche audio da usare quando vuoi</li>
+<li>Un* compagn* di percorso e un gruppo riservato ai partecipanti</li>
+<li>Massimo 6 persone</li>
+</ul>
+<div class="prices">
+<div class="price-box">
+<div class="card__tag">Unstuck</div>
+<div class="price">350 €</div>
+<p style="margin-top:1rem">Il percorso di gruppo completo. È per te se ti senti a tuo agio a lavorare in gruppo e il gruppo, il workbook e le pratiche ti bastano per andare avanti.</p>
+</div>
+<div class="price-box">
+<div class="card__tag">Unstuck level up</div>
+<div class="price">550 €</div>
+<p style="margin-top:1rem">Il percorso di gruppo <strong>più 2 sessioni individuali</strong> con me (valore 220 €). È per te se la tua situazione è molto personale, o se vuoi essere accompagnat* da vicino nel momento di decidere e fare il passo.</p>
+</div>
+</div>
+<p style="margin-top:2rem"><strong>Come si prenota:</strong> con un acconto di 100 € il posto è tuo. Il saldo si versa entro il 17 febbraio.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="narrow">
+<span class="eyebrow">Per chi è</span>
+<h2>Unstuck è per te se…</h2>
+<div class="fit">
+<div class="fit__box fit__box--yes"><h3>È per te se</h3><ul class="check-list">
+<li>sai da tempo che qualcosa deve cambiare, ma continui a trovare ottime ragioni per aspettare</li>
+<li>ci hai già pensato tanto, e hai capito che pensarci ancora non ti sposta</li>
+<li>senti la paura nel corpo ogni volta che ti avvicini alla scelta</li>
+<li>vuoi un percorso serio e concreto, insieme a persone sulla tua stessa soglia</li>
+</ul></div>
+<div class="fit__box fit__box--no"><h3>Non è per te se</h3><ul class="check-list">
+<li>cerchi una soluzione veloce</li>
+<li>vuoi che qualcun* decida al posto tuo</li>
+<li>stai attraversando un momento che chiede un supporto psicologico o medico</li>
+</ul></div>
+</div>
+</div>
+</section>
+
 <section class="section section--alt">
 <div class="narrow">
 <span class="eyebrow">Cosa ti porti a casa</span>
-<h2>Alla fine delle sei settimane</h2>
-<ul class="feature-list"><li><strong>Non sei più sol*.</strong>Hai incontrato altre persone sulla tua stessa soglia, e hai smesso di pensare che il problema sia tu.</li><li><strong>Sai come sta il tuo corpo.</strong>Riconosci quando sei in allerta e hai pratiche semplici per tornare al sicuro, anche nelle giornate piene.</li><li><strong>Leggi i tuoi segnali e distingui la paura da un no vero.</strong>Ansia e tensione non sono più rumore, e le ottime ragioni per aspettare non ti fregano più così facilmente.</li><li><strong>Conosci le parti di te che frenano.</strong>Sai cosa stanno proteggendo, e hai iniziato a dialogarci invece di zittirle.</li><li><strong>Sai dove vuoi andare, e lo senti.</strong>Hai dato un nome ai tuoi valori, e il te del futuro non è più un estraneo.</li><li><strong>Hai fatto il primo passo, e qualcuno l’ha visto.</strong>L’hai detto ad alta voce davanti al gruppo e l’hai fatto. Hai imparato che di te ti puoi fidare.</li><li><strong>Ti porti a casa la tua cassetta degli attrezzi.</strong>Le pratiche che funzionano per te, da usare quando la paura torna a farsi sentire.</li></ul>
+<h2>Dopo sei settimane</h2>
+<ul class="feature-list">
+<li><strong>Sai come sta il tuo corpo.</strong>Riconosci quando sei in allerta e hai una pratica di 10 minuti per tornare al sicuro, anche nelle giornate piene.</li>
+<li><strong>Distingui la paura da un no vero.</strong>Le “ottime ragioni” per aspettare non ti convincono più come prima.</li>
+<li><strong>Conosci le parti di te che frenano.</strong>Sai cosa stanno proteggendo, e ci parli invece di combatterle.</li>
+<li><strong>Sai dove vuoi andare, e lo senti.</strong>Hai dato un nome ai tuoi valori, e la persona che vuoi diventare non è più un’estranea.</li>
+<li><strong>Hai fatto il primo passo.</strong>L’hai detto davanti al gruppo e l’hai fatto davvero. E ti fidi di più di te.</li>
+<li><strong>Non sei più l’unic* bloccat*.</strong>Hai condiviso il percorso con persone sulla tua stessa soglia.</li>
+<li><strong>Hai un piano per i 90 giorni dopo.</strong>E sai cosa fare quando la paura torna.</li>
+</ul>
 </div>
 </section>
+
 <section class="section">
 <div class="wrap split">
 <div class="split__img"><img src="img/cerchio-marocco.jpg" alt="Un cerchio di pratica sulla scogliera in Marocco"></div>
 <div>
 <span class="eyebrow">Chi ti accompagna</span>
 <h2>Sono Flavia, <em>e i gruppi sono casa mia.</em></h2>
-<p>Da anni accompagno gruppi di persone: nei ritiri tra il deserto e l’oceano del Marocco, nei workshop, nelle classi a Barcellona. <strong>So come si crea uno spazio in cui ci si sente al sicuro abbastanza da dire la verità</strong>, anche davanti a persone appena conosciute.</p><p>Mi sono formata nel coaching trasformativo con The Deep Coach di Leon VanderPol, e nello yoga e nella somatica con Behrang Yoga (500 ore). <span class="highlight">E prima di accompagnare gli altri sulla soglia, ci sono stata io.</span></p>
+<p>Da anni accompagno gruppi: nei ritiri tra il deserto e l’oceano del Marocco, nei workshop, nelle classi a Barcellona. <strong>So come si crea uno spazio in cui ci si sente al sicuro abbastanza da dire la verità</strong>, anche davanti a persone appena conosciute.</p><p>Mi sono formata nel coaching trasformativo con The Deep Coach di Leon VanderPol, e nello yoga e nella somatica con Behrang Yoga (500 ore). <span class="highlight">E prima di accompagnare gli altri sulla soglia, ci sono stata io.</span></p>
 <div class="btns"><a class="link-arrow" href="chi-sono.html">Scopri la mia storia</a></div>
 </div>
 </div>
 </section>
+
 <section class="section section--alt">
 <div class="narrow">
 <span class="eyebrow">Domande frequenti</span>
 <h2>Prima di iniziare.</h2>
-<div class="faq"><details><summary>Serve esperienza?</summary><p>No. Le pratiche sono semplici e accessibili a tutt*.</p></details><details><summary>Devo raccontare tutto davanti al gruppo?</summary><p>No. Condividi solo quello che senti di voler condividere.</p></details><details><summary>Che differenza c’è con il coaching 1:1?</summary><p>Il metodo è lo stesso. Nelle 1:1 lo spazio è tutto tuo e andiamo più a fondo sulla tua situazione. Nel gruppo hai la forza delle altre persone sulla tua stessa soglia, a un prezzo più accessibile.</p></details><details><summary>E se salto un incontro?</summary><p>Ti mando la pratica e i punti chiave, così puoi riprendere il filo.</p></details></div>
+<div class="faq">
+<details><summary>Come mi iscrivo?</summary><p>Fino al 17 gennaio puoi entrare in lista d’attesa: chi è in lista ha una settimana di priorità e prenota direttamente. Dal 18 gennaio ci si candida da questa pagina: leggo ogni candidatura e ti rispondo personalmente entro 48 ore. Se è il percorso giusto per te, prenoti il posto con l’acconto di 100 €.</p></details>
+<details><summary>Perché c’è una candidatura?</summary><p>Perché i posti sono solo 6, e un gruppo funziona quando chi c’è dentro sta cercando la stessa cosa. Non è un esame: mi serve solo per capire se Unstuck è davvero ciò che ti serve adesso.</p></details>
+<details><summary>Quale formula scelgo?</summary><p>Se il gruppo, il workbook e le pratiche ti bastano, la formula base. Se la tua situazione è molto personale o vuoi più spazio solo per te, il level up. Se non sai, scegli “non lo so ancora”: ne parliamo.</p></details>
+<details><summary>Serve esperienza?</summary><p>No. Le pratiche sono semplici e accessibili a tutt*.</p></details>
+<details><summary>Devo raccontare tutto davanti al gruppo?</summary><p>No. Condividi solo quello che senti di voler condividere.</p></details>
+<details><summary>E se salto un incontro?</summary><p>Ti mando la pratica e i punti chiave, così puoi riprendere il filo.</p></details>
+<details><summary>Che differenza c’è con il coaching 1:1?</summary><p>Il metodo è lo stesso. Nelle 1:1 lo spazio è tutto tuo e andiamo più a fondo sulla tua situazione. Nel gruppo hai la forza delle altre persone sulla tua stessa soglia, a un prezzo più accessibile.</p></details>
+</div>
 </div>
 </section>
-<section class="section">
-<div class="narrow center">
-<span class="eyebrow">Le altre strade</span>
-<h2>Hai bisogno di uno spazio tutto tuo?</h2>
-<p>Se preferisci un accompagnamento da vicino, sulla tua situazione e con i tuoi tempi, c’è il <strong>coaching 1:1</strong>: cinque incontri solo io e te. E se vuoi portare questo lavoro nel tuo team, c’è la strada per <strong>aziende e partner</strong>.</p>
-<div class="btns"><a class="btn btn--ghost" href="coaching-1-1.html">Scopri il coaching 1:1</a><a class="btn btn--ghost" href="lavora-con-me.html">Vedi tutte le strade</a></div>
-</div>
-</section>
+
 <section class="section section--butter">
 <div class="narrow center">
 <span class="eyebrow">Per chi non è ancora pront*</span>
 <h2>Non è ancora il momento? Puoi iniziare da sol*.</h2>
-<p>Comincia con <em class='accent'>La bussola del corpo</em>: una pratica guidata gratuita e cinque giorni per avvicinarti al tuo prossimo passo. Oppure iscriviti alla newsletter, e quando sarà il momento io sono qui.</p>
-<div class="btns">
-<a class="btn" href="inizia-gratis.html">Inizia gratis</a>
-<a class="btn btn--ghost" href="#footer-newsletter">Iscriviti alla newsletter</a>
-</div>
+<p>Comincia con <em class='accent'>La bussola del corpo</em>: una pratica guidata gratuita e cinque giorni per avvicinarti al tuo prossimo passo.</p>
+<div class="btns"><a class="btn" href="inizia-gratis.html">Inizia gratis</a><a class="btn btn--ghost" href="coaching-1-1.html">Scopri il coaching 1:1</a></div>
 </div>
 </section>
-<section class="section section--dark" id="lista">
+
+<section class="section section--dark" id="iscriviti">
 <div class="narrow center">
-<h2>Vuoi un posto nella <em>prima edizione?</em></h2>
-<p>Lascia nome ed email: ti scrivo appena si aprono le iscrizioni, <span class="highlight">prima di tutt* gli altri.</span></p>
-<div>
-<form class="form" data-form="waitlist">
+
+<div data-phase="waitlist">
+<h2>Vuoi un posto in <em>Unstuck?</em></h2>
+<p>Entra in lista d’attesa: <span class="highlight">il 18 gennaio ti scrivo per prim*</span> e hai una settimana di priorità per prenotare il tuo posto, prima che ne parli pubblicamente.</p>
+<form class="form" data-ml="206819856546268459">
 <input type="text" name="name" placeholder="Il tuo nome" required>
 <input type="email" name="email" placeholder="La tua email" required>
 <button class="btn btn--lilac" type="submit">Entra in lista d’attesa</button>
 </form>
-<p class="form-msg">Grazie! Il modulo verrà collegato a MailerLite a breve.</p>
-<p class="form-note">Ti scrivo solo per questo percorso e per la newsletter. <a href="privacy.html" style="color:inherit">Privacy policy</a></p></div>
+<p class="form-msg">Fatto! Sei in lista d’attesa. Controlla la tua casella (anche promozioni e spam).</p>
+<p class="form-note">Sai già che fa per te? <a href="https://calendly.com/flaventura12/the-good-space-call-conoscitiva?utm_source=sito&amp;utm_medium=landing&amp;utm_campaign=unstuck" target="_blank" rel="noopener" style="color:inherit">Prenota una call</a> e ti assicuri subito il posto. · <a href="privacy.html" style="color:inherit">Privacy policy</a></p>
+</div>
+
+<div data-phase="apply" hidden>
+<h2>Candidati a <em>Unstuck.</em></h2>
+<p>Raccontami qualcosa di te. <span class="highlight">Leggo ogni candidatura e ti rispondo personalmente entro 48 ore.</span></p>
+<form class="form form--apply" data-ml="206819857515152941">
+<input type="text" name="name" placeholder="Il tuo nome" required>
+<input type="email" name="email" placeholder="La tua email" required>
+<label for="f-blocco">In cosa senti di essere bloccat*, e quale passo vorresti finalmente fare?</label>
+<textarea id="f-blocco" name="unstuck_blocco" maxlength="1000" required></textarea>
+<label for="f-ora">Perché proprio adesso?</label>
+<textarea id="f-ora" name="unstuck_perche_ora" maxlength="1000" required></textarea>
+<label for="f-formula">Quale formula ti interessa?</label>
+<select id="f-formula" name="unstuck_formula" required>
+<option value="" disabled selected>Scegli…</option>
+<option>Base (350 €)</option>
+<option>Level up (550 €)</option>
+<option>Non lo so ancora</option>
+</select>
+<button class="btn btn--lilac" type="submit" style="margin-top:.8rem">Invia la candidatura</button>
+</form>
+<p class="form-msg">Grazie! Ho ricevuto la tua candidatura: ti rispondo entro 48 ore. Controlla la tua casella (anche promozioni e spam).</p>
+<p class="form-note">Preferisci parlarne prima? <a href="https://calendly.com/flaventura12/the-good-space-call-conoscitiva?utm_source=sito&amp;utm_medium=landing&amp;utm_campaign=unstuck" target="_blank" rel="noopener" style="color:inherit">Prenota una call</a>. · <a href="privacy.html" style="color:inherit">Privacy policy</a></p>
+</div>
+
 </div>
 </section>
 </main>
 <script src="layout.js?v=7"></script>
 <script src="main.js?v=7"></script>
+<script>
+(function () {
+  // Dal 18 gennaio 2027 (ora di Madrid) la pagina passa da lista d'attesa a candidatura
+  var apply = new Date() >= new Date('2027-01-18T00:00:00+01:00') || /[?&]fase=candidatura/.test(location.search);
+  document.querySelectorAll('[data-phase]').forEach(function (el) {
+    el.hidden = (el.getAttribute('data-phase') === 'apply') !== apply;
+  });
+  // Invio dei moduli a MailerLite
+  document.querySelectorAll('form[data-ml]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      var btn = form.querySelector('button');
+      btn.disabled = true;
+      var data = new FormData();
+      Array.prototype.forEach.call(form.elements, function (f) {
+        if (f.name) data.append('fields[' + f.name + ']', f.value.trim());
+      });
+      data.append('ml-submit', '1');
+      data.append('anticsrf', 'true');
+      fetch('https://assets.mailerlite.com/jsonp/843720/forms/' + form.getAttribute('data-ml') + '/subscribe', { method: 'POST', body: data, mode: 'no-cors' })
+        .catch(function () {})
+        .then(function () {
+          form.style.display = 'none';
+          var msg = form.parentElement.querySelector('.form-msg');
+          if (msg) msg.style.display = 'block';
+        });
+    }, true);
+  });
+})();
+</script>
 </body>
 </html>
