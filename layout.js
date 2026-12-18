@@ -43,7 +43,7 @@
   var subs = T.sub.map(function (x) { return a(x[0], x[1]); }).join('');
   var header = '<div class="todo-banner">' + T.banner + '</div>' +
     '<header class="site-header"><div class="wrap">' +
-    '<a class="logo" href="index.html" aria-label="The Good Space, home"><img src="' + LOGO + '" alt="The Good Space"></a>' +
+    '<a class="logo" href="index.html" aria-label="The Good Space | Flavia Ventura, home"><img src="' + LOGO + '" alt="The Good Space"><span class="logo-name">| Flavia Ventura</span></a>' +
     '<button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>' +
     '<nav class="nav">' + a(T.approach[0], T.approach[1]) +
     '<div class="dropdown"><button type="button">' + T.work + '</button><div class="dropdown-menu"><div class="inner">' + subs + '</div></div></div>' +
@@ -51,7 +51,7 @@
     '<a class="btn btn--small" href="' + CALL + '" target="_blank" rel="noopener">' + T.book + '</a>' + lang + '</nav>' +
     '</div></header>';
   var footer = '<footer class="site-footer"><div class="wrap"><div class="footer-grid">' +
-    '<div><a class="footer-logo" href="index.html"><img src="' + LOGO + '" alt="The Good Space"></a><p>' + T.tagline + '</p></div>' +
+    '<div><a class="footer-logo" href="index.html"><img src="' + LOGO + '" alt="The Good Space"><span class="logo-name">| Flavia Ventura</span></a><p>' + T.tagline + '</p></div>' +
     '<div><h4>' + T.fWork + '</h4><ul>' + T.sub.slice(1).concat([T.free]).map(function (x) { return '<li>' + a(x[0], x[1]) + '</li>'; }).join('') + '</ul></div>' +
     '<div><h4>' + T.fTGS + '</h4><ul><li>' + a(T.approach[0], T.approach[1]) + '</li><li>' + a(T.about[0], T.about[1]) + '</li>' +
     '<li><a href="https://ritiriitineranti.it/" target="_blank" rel="noopener">Ritiri Itineranti</a></li><li><a href="mailto:hello@thegoodspace.it">hello@thegoodspace.it</a></li>' +
