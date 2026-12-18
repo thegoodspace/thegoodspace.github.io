@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unstuck · percorso di gruppo online · The Good Space</title>
+<title>Unstuck · percorso di gruppo online · The Good Space | Flavia Ventura</title>
 <meta name="description" content="Unstuck: sei settimane di coaching somatico in piccolo gruppo online, per fare finalmente il passo che rimandi. Dal 24 febbraio 2027, il mercoledì alle 19, massimo 6 persone.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <style>
 [hidden]{display:none!important}
 .form textarea,.form select{flex:1 1 100%;padding:.95em 1.3em;border-radius:22px;border:2px solid transparent;background:var(--white);font:inherit;font-size:.95rem;color:var(--text);transition:border-color .25s}
@@ -50,6 +50,9 @@
 .funfact__line{font-family:var(--font-head);font-size:1.15rem;color:var(--ink);margin:0!important}
 .funfact__flower{position:absolute;width:44px;top:-18px;right:22px;transform:rotate(14deg)}
 #iscriviti .form-msg{font-size:1.15rem;line-height:1.6;max-width:560px;margin:1rem auto}
+.gallery{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:16px;margin-top:1.2rem}
+.gallery img{width:100%;height:360px;object-fit:cover;border-radius:var(--radius)}
+@media (max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{grid-column:1/-1}.gallery img{height:220px}}
 @media (max-width:760px){.prices{grid-template-columns:1fr}}
 </style>
 </head>
@@ -98,7 +101,7 @@
 </section>
 
 <section class="photo-band">
-<div class="photo-band__bg" style="background-image:url('img/gruppo-pratica.jpg');background-position:center 60%"></div>
+<div class="photo-band__bg" style="background-image:url('img/_DSC9301.JPG');background-position:center 55%"></div>
 <div class="wrap"><div class="pill"><span class="eyebrow">Perché in gruppo</span>
 <h2>In gruppo smetti di sentirti <em>l’unic* ferm*.</em></h2>
 <p>Ascoltare un’altra persona raccontare la tua stessa paura ha un effetto potente: <span class="highlight">smetti di pensare che il problema sia tu.</span> Essere vist* da altri, senza giudizio, è già una forma di regolazione.</p>
@@ -120,6 +123,17 @@
 </div>
 <div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
 <div class="btns"><a class="link-arrow" href="approccio.html">Scopri il mio approccio</a></div>
+</div>
+</section>
+
+<section class="section section--alt gallery-sec">
+<div class="wrap">
+<span class="eyebrow">Workbook, pratiche, cerchio: un assaggio dal mio ultimo ritiro</span>
+<div class="gallery">
+<img src="img/_DSC9580.JPG" alt="Un gruppo al lavoro sui workbook durante un ritiro" loading="lazy">
+<img src="img/_DSC9570.JPG" alt="Il workbook con l’identikit dei valori" loading="lazy">
+<img src="img/_DSC9200.JPG" alt="La ruota della vita compilata a mano" loading="lazy">
+</div>
 </div>
 </section>
 
@@ -192,7 +206,7 @@
 
 <section class="section glow glow--alt">
 <div class="wrap split">
-<div class="split__img"><img src="img/cerchio-marocco.jpg" alt="Un cerchio di pratica sulla scogliera in Marocco"></div>
+<div class="split__img"><img src="img/_DSC8817%20(1).JPG" alt="Flavia prepara lo spazio di pratica a Sidi Kaouki" style="object-position:50% 50%"></div>
 <div>
 <span class="eyebrow">Chi ti accompagna</span>
 <h2>Ciao, sono Flavia, <em>e credo fermamente nel potere dell’insieme.</em></h2>
@@ -207,7 +221,7 @@
 <span class="eyebrow">Domande frequenti</span>
 <h2>Prima di iniziare.</h2>
 <div class="faq">
-<details><summary>Come mi iscrivo?</summary><p>Fino al 17 gennaio puoi entrare in lista d’attesa: chi è in lista ha una settimana di priorità e prenota direttamente. Dal 18 gennaio ci si candida da questa pagina: leggo ogni candidatura e ti rispondo personalmente entro 48 ore. Se è il percorso giusto per te, prenoti il posto con l’acconto di 100 €.</p></details>
+<details><summary>Come mi iscrivo?</summary><p>Ti candidi da questa pagina: leggo ogni candidatura e ti rispondo personalmente entro 48 ore. Se è il percorso giusto per te, prenoti il posto con l’acconto di 100 €. I posti sono 6 e si assegnano in ordine di conferma.</p></details>
 <details><summary>Perché c’è una candidatura?</summary><p>Perché i posti sono solo 6, e un gruppo funziona quando chi c’è dentro sta cercando la stessa cosa. Non è un esame: mi serve solo per capire se Unstuck è davvero ciò che ti serve adesso.</p></details>
 <details><summary>Quale formula scelgo?</summary><p>Se il gruppo, il workbook e le pratiche ti bastano, la formula base. Se la tua situazione è molto personale o vuoi più spazio solo per te, il level up. Se non sai, scegli “non lo so ancora”: ne parliamo.</p></details>
 <details><summary>Serve esperienza?</summary><p>No. Le pratiche sono semplici e accessibili a tutt*.</p></details>
@@ -272,12 +286,12 @@
 </div>
 </section>
 </main>
-<script src="layout.js?v=7"></script>
+<script src="layout.js?v=8"></script>
 <script src="main.js?v=7"></script>
 <script>
 (function () {
-  // Dal 18 gennaio 2027 (ora di Madrid) la pagina passa da lista d'attesa a candidatura
-  var apply = new Date() >= new Date('2027-01-18T00:00:00+01:00') || /[?&]fase=candidatura/.test(location.search);
+  // Candidature aperte dal 18 dicembre 2026 (la lista d'attesa resta nel codice, nascosta)
+  var apply = !/[?&]fase=lista/.test(location.search);
   document.querySelectorAll('[data-phase]').forEach(function (el) {
     el.hidden = (el.getAttribute('data-phase') === 'apply') !== apply;
   });
