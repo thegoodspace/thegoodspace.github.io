@@ -167,8 +167,24 @@ document.addEventListener('DOMContentLoaded', function () {
     form.addEventListener('submit', function (e) {
       if (form.getAttribute('action')) return;
       e.preventDefault();
-      var msg = form.parentElement.querySelector('.form-msg');
-      if (msg) msg.style.display = 'block';
+      // Moduli collegati a MailerLite (account 843720)
+      var ML = { bussola: '207293003235066900', newsletter: '207293004390598112' };
+      var id = ML[form.getAttribute('data-form')];
+      var done = function () {
+        form.style.display = 'none';
+        var msg = form.parentElement.querySelector('.form-msg');
+        if (msg) msg.style.display = 'block';
+      };
+      if (!id) { done(); return; }
+      var btn = form.querySelector('button'); if (btn) btn.disabled = true;
+      var data = new FormData();
+      Array.prototype.forEach.call(form.elements, function (f) {
+        if (f.name) data.append('fields[' + f.name + ']', f.value.trim());
+      });
+      data.append('ml-submit', '1');
+      data.append('anticsrf', 'true');
+      fetch('https://assets.mailerlite.com/jsonp/843720/forms/' + id + '/subscribe', { method: 'POST', body: data, mode: 'no-cors' })
+        .catch(function () {}).then(done);
     });
   });
 
