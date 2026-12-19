@@ -25,7 +25,7 @@
     about: ['about.html', 'About me'], free: ['start-free.html', 'Start free'], book: 'Book a call',
     tagline: 'Somatic coaching for the leap you keep postponing.<br>Online and in Barcelona · italiano, español, english.',
     fWork: 'Work with me', fTGS: 'The Good Space', nl: 'The newsletter', nlText: 'I write when I have something real to tell you.',
-    name: 'Your name', email: 'Your email', join: 'Subscribe', thanks: '<strong>Thank you!</strong> I’ve sent you an email to confirm your subscription.',
+    name: 'Your name', email: 'Your email', join: 'Subscribe', thanks: '<strong>Thank you, you’re in!</strong> Talk soon in your inbox.',
     note: 'By subscribing you agree to receive my emails. You can unsubscribe anytime.', legal: [['privacy.html', 'Privacy'], ['cookie.html', 'Cookies'], ['terms.html', 'Terms & conditions']],
     vat: 'VAT', todo: '[number]'
   } : {
@@ -35,7 +35,7 @@
     about: ['chi-sono.html', 'Chi sono'], free: ['inizia-gratis.html', 'Inizia gratis'], book: 'Prenota una call',
     tagline: 'Coaching somatico per il salto che continui a rimandare.<br>Online e a Barcellona · italiano, español, english.',
     fWork: 'Lavora con me', fTGS: 'The Good Space', nl: 'La newsletter', nlText: 'Scrivo quando ho qualcosa di vero da dirti.',
-    name: 'Il tuo nome', email: 'La tua email', join: 'Iscriviti', thanks: '<strong>Grazie!</strong> Ti ho mandato un’email per confermare l’iscrizione: controlla anche promozioni e spam.',
+    name: 'Il tuo nome', email: 'La tua email', join: 'Iscriviti', thanks: '<strong>Grazie, sei dentro!</strong> Ci sentiamo presto nella tua casella.',
     note: 'Iscrivendoti accetti di ricevere le mie email. Puoi cancellarti quando vuoi.', legal: [['privacy.html', 'Privacy'], ['cookie.html', 'Cookie'], ['termini.html', 'Termini e condizioni']],
     vat: 'P. IVA', todo: '[numero]'
   };
