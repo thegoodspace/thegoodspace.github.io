@@ -28,6 +28,10 @@
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:1rem}
 .two-col .col-title{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac-deep)}
 .print-btn{margin-top:1.4rem}
+.wb-photo{margin:0 0 1rem}
+.wb-photo img{width:100%;height:420px;object-fit:cover;object-position:50% 30%;border-radius:24px}
+@media (max-width:760px){.wb-photo img{height:300px}}
+@media print{.wb-photo{display:none}}
 .cta-box{background:var(--lilac);color:#fff;border-radius:28px;padding:2.2rem 2rem;margin-top:2.4rem}
 .cta-box h2{color:#fff;margin-top:0}
 .cta-box p{color:#fff}
@@ -55,6 +59,8 @@
 
 <section class="section glow">
 <div class="narrow">
+
+<figure class="wb-photo"><img src="_DSC8829%20(1).JPG" alt="Flavia prepara lo spazio per la pratica" loading="lazy"></figure>
 
 <div class="wb-step">
 <span class="tag">Prima di iniziare · 2 minuti</span>
