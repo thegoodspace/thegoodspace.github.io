@@ -41,7 +41,8 @@
   };
   var a = function (h, l) { return '<a href="' + h + '">' + l + '</a>'; };
   var subs = T.sub.map(function (x) { return a(x[0], x[1]); }).join('');
-  var header = '<div class="todo-banner">' + T.banner + '</div>' +
+  var noBanner = ['fine-anno.html', 'coaching-di-gruppo.html'].indexOf(document.body.getAttribute('data-page')) !== -1;
+  var header = (noBanner ? '' : '<div class="todo-banner">' + T.banner + '</div>') +
     '<header class="site-header"><div class="wrap">' +
     '<a class="logo" href="index.html" aria-label="The Good Space | Flavia Ventura, home"><img src="' + LOGO + '" alt="The Good Space"><span class="logo-name">| Flavia Ventura</span></a>' +
     '<button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>' +
