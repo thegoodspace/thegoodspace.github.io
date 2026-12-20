@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', function () {
       if (form.getAttribute('action')) return;
       e.preventDefault();
       // Moduli collegati a MailerLite (account 843720)
-      var ML = { bussola: '207293003235066900', newsletter: '207293004390598112' };
+      var ML = { challenge: '207293003235066900', bussola: '207293003235066900', newsletter: '207293004390598112' };
       var id = ML[form.getAttribute('data-form')];
       var done = function () {
         form.style.display = 'none';
