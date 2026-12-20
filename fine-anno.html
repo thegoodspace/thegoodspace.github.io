@@ -26,6 +26,11 @@
 .lines{margin-top:1rem}
 .lines span{display:block;height:2.1rem;border-bottom:1px solid var(--line)}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:1rem}
+.narrow.wb-wrap{max-width:1000px!important;width:min(1000px,92%)}
+.col-title{white-space:nowrap}
+.wb-step .q{margin:1.4rem 0 0}
+.lines{margin-top:.2rem}
+.lines span{height:2.3rem}
 .three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:1rem}
 .two-col .col-title,.three-col .col-title{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--lilac-deep)}
 .print-btn{margin-top:1.4rem}
@@ -36,7 +41,7 @@
 .cta-box{background:var(--lilac);color:#fff;border-radius:28px;padding:2.2rem 2rem;margin-top:2.4rem}
 .cta-box h2{color:#fff;margin-top:0}
 .cta-box p{color:#fff}
-@media (max-width:760px){.two-col,.three-col{grid-template-columns:1fr}.wb-step{padding:1.3rem 1.2rem}}
+@media (max-width:760px){.two-col,.three-col{grid-template-columns:1fr}.col-title{white-space:normal}.wb-step{padding:1.3rem 1.2rem}}
 @media print{
   .todo-banner,.site-header,.site-footer,footer,.print-btn,.flower,.btns,.cta-box .btn{display:none!important}
   .glow::before,.glow::after{display:none}
@@ -59,7 +64,7 @@
 </section>
 
 <section class="section glow">
-<div class="narrow">
+<div class="narrow wb-wrap">
 
 <figure class="wb-photo"><img src="_DSC8819%20(1).JPG" alt="Flavia prepara lo spazio per la pratica" loading="lazy"></figure>
 
@@ -75,11 +80,11 @@
 <h3>Il 2026, senza giudizio.</h3>
 <p>Cosa ha funzionato quest’anno? Per cosa ti senti grat*, anche nelle cose piccole?</p>
 <div class="lines"><span></span><span></span><span></span></div>
-<p style="margin-top:1.2rem">Cosa ti sei portat* dietro quest’anno senza averlo scelto?</p>
+<p class="q">Cosa ti sei portat* dietro quest’anno senza averlo scelto?</p>
 <div class="lines"><span></span><span></span><span></span></div>
-<p style="margin-top:1.2rem">Quando ti sei sentit* più te stess*? Dov’eri, con chi?</p>
+<p class="q">Quando ti sei sentit* più te stess*? Dov’eri, con chi?</p>
 <div class="lines"><span></span><span></span><span></span></div>
-<p style="margin-top:1.2rem">Cosa hai rimandato? E cosa ti ha fermat* davvero?</p>
+<p class="q">Cosa hai rimandato? E cosa ti ha fermat* davvero?</p>
 <div class="lines"><span></span><span></span><span></span></div>
 </div>
 
@@ -104,7 +109,7 @@
 <p>Poi rileggi solo la colonna del contrario, piano. Nota cosa succede nel corpo: il respiro si allunga, le spalle scendono, qualcosa si apre? Quando il corpo si ammorbidisce leggendo una riga, di solito lì c’è qualcosa che desideri davvero. <strong>È la tua direzione per il 2027.</strong></p>
 <div class="three-col">
 <div><div class="col-title">Cosa lascio</div><div class="lines"><span></span><span></span><span></span><span></span><span></span></div></div>
-<div><div class="col-title">Come voglio sentirmi invece</div><div class="lines"><span></span><span></span><span></span><span></span><span></span></div></div>
+<div><div class="col-title">Cosa porto (il contrario)</div><div class="lines"><span></span><span></span><span></span><span></span><span></span></div></div>
 <div><div class="col-title">Cosa succede nel corpo</div><div class="lines"><span></span><span></span><span></span><span></span><span></span></div></div>
 </div>
 </div>
@@ -113,10 +118,10 @@
 <span class="tag">4 · Il 2027</span>
 <h3>Una parola e un passo.</h3>
 <p>Una parola che vuoi portare con te nel nuovo anno:</p>
-<div class="lines"><span></span></div>
-<p style="margin-top:1.2rem">Un passo piccolo, concreto, che puoi fare entro fine gennaio:</p>
 <div class="lines"><span></span><span></span></div>
-<p style="margin-top:1.2rem">Chi o cosa può aiutarti a farlo davvero?</p>
+<p class="q">Un passo piccolo, concreto, che puoi fare entro fine gennaio:</p>
+<div class="lines"><span></span><span></span></div>
+<p class="q">Chi o cosa può aiutarti a farlo davvero?</p>
 <div class="lines"><span></span><span></span></div>
 </div>
 
