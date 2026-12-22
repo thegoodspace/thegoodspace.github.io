@@ -529,6 +529,6 @@ img[src*="0C2A24"], img[src*="0C2A25"], .photo-band__bg--warm { filter: saturate
 .card, .fit__box { position: relative; overflow: hidden; }
 .card::before, .fit__box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--lilac), var(--butter)); }
 .card--dark::before { background: linear-gradient(90deg, var(--butter), var(--lilac)); }
-/* footer: onda sottile e sfumata */
-.site-footer::before { top: -47px; height: 48px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 48' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2399A2D6' stop-opacity='0'/%3E%3Cstop offset='.55' stop-color='%2399A2D6' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%2399A2D6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 48 L0 22 C 260 4 520 6 760 20 C 1000 34 1220 32 1440 12 L1440 48 Z' fill='url(%23g)'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
+/* footer: onda morbida a due velature */
+.site-footer::before { top: -55px; height: 56px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 56' preserveAspectRatio='none'%3E%3Cpath d='M0 56 L0 20 C 240 2 500 2 740 18 C 980 34 1220 34 1440 10 L1440 56 Z' fill='%2399A2D6' fill-opacity='.35'/%3E%3Cpath d='M0 56 L0 34 C 260 14 520 16 760 30 C 1000 44 1220 44 1440 24 L1440 56 Z' fill='%2399A2D6'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
