@@ -19,6 +19,7 @@
 .prices .price-box h3{margin-top:0}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:1.4rem 0 0;padding:0;list-style:none;font-size:.95rem}
 .facts li::before{content:"· ";color:var(--lilac-deep)}
+.keypair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:1.4rem 0 2.4rem}.kp{border-radius:28px;padding:30px 28px 26px;position:relative}.kp--lilac{background:var(--lilac);color:var(--lilac-deep)}.kp--butter{background:var(--butter);color:var(--butter-ink)}.kp__n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.55);font-weight:600;font-size:.9rem;margin-bottom:14px}.kp__big{font-family:var(--font-head);font-size:1.45rem;line-height:1.25;font-weight:600;margin:0 0 .7rem}.kp__big em{font-family:var(--font-accent);font-weight:600}.kp p:last-child{margin:0;font-size:.98rem}@media (max-width:760px){.keypair{grid-template-columns:1fr}.kp__big{font-size:1.3rem}}
 .page-hero,#iscriviti{position:relative;overflow:hidden}
 .flower{position:absolute;pointer-events:none;z-index:0}
 .page-hero .narrow,#iscriviti .narrow{position:relative;z-index:1}
@@ -39,10 +40,10 @@
 .questions li:last-child{border-bottom:0}
 .flower--e{width:84px;top:6%;left:5%;transform:rotate(8deg)}
 .flower--f{width:46px;bottom:8%;right:7%;transform:rotate(-20deg)}
-.flower--g{width:70px;top:8%;left:5%;transform:rotate(-10deg)}
+.flower--g{width:70px;top:6%;right:6%;transform:rotate(-10deg)}
 .flower--h{width:52px;top:10%;left:6%;transform:rotate(15deg)}
 .flower--i{width:60px;bottom:8%;right:8%;transform:rotate(20deg)}
-@media (max-width:760px){.flower--e{width:52px;top:2%;left:3%}.flower--f,.flower--h{display:none}.flower--g{width:44px;top:2%;left:3%}.flower--i{width:40px}}
+@media (max-width:760px){.flower--e{width:52px;top:2%;left:3%}.flower--f,.flower--h{display:none}.flower--g{width:44px;top:2%;right:3%}.flower--i{width:40px}}
 .cta-mid{margin-top:2rem}
 .inline-photo{margin:2rem 0 0}
 .inline-photo img{width:100%;height:380px;object-fit:cover;border-radius:var(--radius)}
@@ -70,8 +71,8 @@
 <p class="lead">Sei settimane di coaching somatico in un piccolo gruppo, per chi sente da tempo che qualcosa deve cambiare ma continua a rimandare. <strong>È arrivato il momento di fare il primo passo verso di te.</strong></p>
 <ul class="facts"><li>6 incontri live online</li><li>il mercoledì alle 19</li><li>dal 24 febbraio al 31 marzo</li><li>massimo 6 persone</li></ul>
 <div class="btns">
-<a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a>
-<a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a>
+<a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a>
+<a class="btn" href="#iscriviti" data-phase="apply">Candidati</a>
 <a class="btn btn--ghost" href="https://calendly.com/flaventura12/the-good-space-call-conoscitiva?utm_source=sito&amp;utm_medium=landing&amp;utm_campaign=unstuck" target="_blank" rel="noopener">Prenota una call</a>
 </div>
 </div>
@@ -90,7 +91,7 @@
 </ul>
 <p>Ci hai pensato in tutti i modi: liste di pro e contro, conversazioni infinite, “dopo l’estate”, “prima metto da parte qualche soldo”. E intanto il tempo passa.</p>
 <p class="big-line">Potrebbe sembrare pigrizia. <span class="highlight">In realtà è il tuo sistema nervoso che ti protegge da ciò che non conosce.</span></p>
-<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
+<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply">Candidati</a></div>
 </div>
 </section>
 
@@ -101,7 +102,7 @@
 <p>Il corpo ha un compito prima di tutti gli altri: tenerti al sicuro. E per lui sicuro vuol dire conosciuto. Ogni cambiamento porta con sé paura, incertezza, magari il dolore di deludere qualcuno o te stess*. Se finora davanti a quelle sensazioni sei sempre scappat*, il corpo non ha mai avuto la prova di poterle reggere. Così tira il freno, e l’allerta si traveste da “ottime ragioni” per aspettare.</p>
 <p>Per questo pensarci di più non ti sposta: <span class="highlight">pensare, spesso, è una fuga dalla sensazione.</span> <strong>Prima serve creare sicurezza nel corpo e imparare a restare nel disagio, un po’ alla volta. Solo allora puoi sentire cosa vuoi davvero, e scegliere.</strong></p>
 <p><strong>In Unstuck impari due cose che nessuno ci ha mai insegnato:</strong></p>
-<ul class="check-list"><li><strong>Decodificare i tuoi segnali, ascoltandoli</strong> invece di combatterli: ansia, tensione e stanchezza diventano informazioni.</li><li><strong>Il coraggio di ascoltare la parte di te che ha paura, invece di zittirla.</strong> È lì che il freno inizia ad allentarsi.</li></ul>
+<div class="keypair"><div class="kp kp--lilac"><span class="kp__n">1</span><p class="kp__big">Decodificare i tuoi segnali, <em>ascoltandoli.</em></p><p>Invece di combatterli: ansia, tensione e stanchezza diventano informazioni.</p></div><div class="kp kp--butter"><span class="kp__n">2</span><p class="kp__big">Il coraggio di ascoltare la parte di te che ha paura, <em>invece di zittirla.</em></p><p>È lì che il freno inizia ad allentarsi.</p></div></div>
 <div class="funfact"><img class="funfact__flower" src="img/fiore-lilla.svg?v=2" alt=""><span class="funfact__tag">Lo sapevi?</span><p>Lo psicologo Hal Hershfield ha mostrato che spesso trattiamo il nostro “io” del futuro quasi come uno sconosciuto: più ci sembra lontano, meno scegliamo in funzione sua.</p><p class="funfact__line">Il salto non è diventare un’altra persona. È rendere familiare quella che vuoi diventare.</p></div>
 <figure class="inline-photo"><img src="0C2A2451_resized.jpg" alt="Flavia durante il workshop Act From It a Barcellona" loading="lazy"><figcaption>Rendere il cambiamento familiare: un momento del workshop Act From It, a Barcellona.</figcaption></figure>
 </div>
@@ -128,7 +129,7 @@
 <div class="step"><div class="step__num">5</div><div><h3>Decidere e agire</h3><div class="step__sub"><span class="phase">Direzione</span><span class="tagline">dal “poi vediamo” all’azione</span></div><p>Trasformi la visione in un passo concreto e sostenibile. Prepari un piano “se… allora” per quando arriva la paura (le intenzioni di implementazione studiate da Peter Gollwitzer), lo dici davanti al gruppo e lo fai.</p><p class="tools">Strumenti: scelta incarnata (sentire il sì e il no nel corpo), piano “se… allora”, impegno condiviso.</p></div></div>
 <div class="step"><div class="step__num">6</div><div><h3>Continuare da sol*</h3><div class="step__sub"><span class="phase">Tutti e quattro</span><span class="tagline">i quattro piani insieme</span></div><p>Raccontiamo i passi fatti e cosa è cambiato. Costruisci il tuo piano per i 90 giorni dopo e sai cosa fare quando la paura torna. Perché tornerà, ed è normale.</p><p class="tools">Strumenti: integrazione, piano dei 90 giorni, pratiche per continuare da sol*.</p></div></div>
 </div>
-<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
+<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply">Candidati</a></div>
 <div class="btns"><a class="link-arrow" href="approccio.html">Scopri il mio approccio</a></div>
 </div>
 </section>
@@ -169,7 +170,7 @@
 </div>
 </div>
 <p style="margin-top:2rem"><strong>Come si prenota:</strong> con un acconto di 100 € il posto è tuo. Il saldo si versa entro il 17 febbraio.</p>
-<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
+<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply">Candidati</a></div>
 </div>
 </section>
 
@@ -188,9 +189,11 @@
 <div class="fit__box fit__box--no"><h3>Non è per te se</h3><ul class="check-list">
 <li>cerchi una soluzione veloce</li>
 <li>vuoi che qualcun* decida al posto tuo</li>
+<li>non hai spazio per un incontro a settimana e qualche minuto di pratica tra un incontro e l’altro</li>
+<li>stai attraversando una crisi acuta o cerchi un percorso di terapia: in quel caso è meglio partire da lì</li>
 </ul></div>
 </div>
-<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
+<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply">Candidati</a></div>
 </div>
 </section>
 
@@ -236,7 +239,7 @@
 <details><summary>E se salto un incontro?</summary><p>Ti mando la pratica e i punti chiave, così puoi riprendere il filo.</p></details>
 <details><summary>Che differenza c’è con il coaching 1:1?</summary><p>Il metodo è lo stesso. Nelle 1:1 lo spazio è tutto tuo e andiamo più a fondo sulla tua situazione. Nel gruppo hai la forza delle altre persone sulla tua stessa soglia, a un prezzo più accessibile.</p></details>
 </div>
-<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist">Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply" hidden>Candidati</a></div>
+<div class="btns cta-mid"><a class="btn" href="#iscriviti" data-phase="waitlist" hidden>Entra in lista d’attesa</a><a class="btn" href="#iscriviti" data-phase="apply">Candidati</a></div>
 </div>
 </section>
 
@@ -253,7 +256,7 @@
 <img class="flower flower--c" src="img/fiore.svg?v=2" alt=""><img class="flower flower--d" src="img/fiore.svg?v=2" alt="">
 <div class="narrow center">
 
-<div data-phase="waitlist">
+<div data-phase="waitlist" hidden>
 <h2>Smetti di aspettare <em>il momento giusto.</em></h2>
 <p>Entra in lista d’attesa per <strong>Unstuck</strong>: <span class="highlight">il 18 gennaio ti scrivo per prim*</span> e hai una settimana di priorità per prenotare il tuo posto, prima che ne parli pubblicamente.</p>
 <form class="form" data-ml="206819856546268459">
@@ -266,7 +269,7 @@
 <p class="form-note">Sai già che fa per te? <a href="https://calendly.com/flaventura12/the-good-space-call-conoscitiva?utm_source=sito&amp;utm_medium=landing&amp;utm_campaign=unstuck" target="_blank" rel="noopener" style="color:inherit">Prenota una call</a> e ti assicuri subito il posto. · <a href="privacy.html" style="color:inherit">Privacy policy</a></p>
 </div>
 
-<div data-phase="apply" hidden>
+<div data-phase="apply">
 <h2>Candidati a <em>Unstuck.</em></h2>
 <p>Raccontami qualcosa di te. <span class="highlight">Leggo ogni candidatura e ti rispondo personalmente entro 48 ore.</span></p>
 <form class="form form--apply" data-ml="206819857515152941">
