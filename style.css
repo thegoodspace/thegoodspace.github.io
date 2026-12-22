@@ -498,3 +498,21 @@ p .accent, li .accent, .lead .accent, p em.accent { font-family: inherit; font-s
 .site-footer { border-radius: 0; position: relative; margin-top: 0; z-index: 2; }
 .site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: -69px; height: 70px; pointer-events: none;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 70 L0 38 C 240 6 480 6 720 30 C 960 54 1200 58 1440 22 L1440 70 Z' fill='%2399A2D6'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
+/* box meno "arlecchino" ovunque + titoli più presenti */
+.card--violet { background: var(--lilac-soft); color: var(--text); box-shadow: none; }
+.card--violet h3, .card--violet strong { color: var(--ink); }
+.card--violet .card__tag { background: var(--white); color: var(--lilac-deep); }
+.card--butter { background: var(--butter-soft); color: var(--text); box-shadow: none; }
+.card--butter h3 { color: var(--ink); }
+.card--butter .card__tag { background: var(--white); color: var(--butter-ink); }
+.card h3 { font-size: 1.55rem; line-height: 1.15; font-weight: 600; }
+.fit__box h3 { font-size: 1.5rem; line-height: 1.15; font-weight: 600; margin-bottom: .6rem; }
+.card ul li { margin-bottom: .3rem; }
+/* foto del workshop con Marek: stessi toni caldi delle altre */
+img[src*="0C2A24"], img[src*="0C2A25"], .photo-band__bg--warm { filter: saturate(.82) contrast(.93) sepia(.08) brightness(1.02); }
+/* sezione Unstuck nelle altre pagine */
+.unstuck-band { position: relative; overflow: hidden; }
+.unstuck-band .flower-deco { position: absolute; pointer-events: none; }
+.unstuck-band .narrow { position: relative; z-index: 1; }
+.unstuck-band .facts-inline { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; list-style: none; padding: 0; margin: 1.4rem 0 0; }
+.unstuck-band .facts-inline li { background: rgba(255,255,255,.55); color: var(--lilac-deep); border-radius: 40px; padding: .35em 1em; font-size: .9rem; }
