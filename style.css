@@ -325,7 +325,9 @@ strong { font-weight: 600; color: var(--ink); }
 .fit__box { padding: 32px; border-radius: var(--radius); background: var(--white); }
 .fit__box--yes { background: var(--lilac); color: var(--lilac-deep); }
 .fit__box--yes h3 { color: var(--lilac-deep); }
-.fit__box--no { background: transparent; border: 2px dashed var(--line); }
+.fit__box--no { background: var(--butter); color: var(--butter-ink); }
+.fit__box--no h3 { color: var(--butter-ink); }
+.fit__box--no .check-list li::before { content: "×"; background: var(--white); color: var(--butter-ink); font-size: .95rem; }
 .fit__box h3 { font-size: 1.1rem; }
 
 /* Testimonianze: carosello */
