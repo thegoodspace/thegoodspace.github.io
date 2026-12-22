@@ -27,7 +27,7 @@
     fWork: 'Work with me', fTGS: 'The Good Space', nl: 'The newsletter', nlText: 'I write when I have something real to tell you.',
     name: 'Your name', email: 'Your email', join: 'Subscribe', thanks: '<strong>Thank you, you’re in!</strong> Talk soon in your inbox.',
     note: 'By subscribing you agree to receive my emails. You can unsubscribe anytime.', legal: [['privacy.html', 'Privacy'], ['cookie.html', 'Cookies'], ['terms.html', 'Terms & conditions']],
-    vat: 'VAT', todo: '[number]'
+    vat: 'VAT', todo: '12857230010'
   } : {
     banner: 'Sito in costruzione · versione di prova. Le parti evidenziate in giallo sono ancora da decidere.',
     approach: ['approccio.html', 'Il mio approccio'], work: 'Lavora con me',
@@ -37,7 +37,7 @@
     fWork: 'Lavora con me', fTGS: 'The Good Space', nl: 'La newsletter', nlText: 'Scrivo quando ho qualcosa di vero da dirti.',
     name: 'Il tuo nome', email: 'La tua email', join: 'Iscriviti', thanks: '<strong>Grazie, sei dentro!</strong> Ci sentiamo presto nella tua casella.',
     note: 'Iscrivendoti accetti di ricevere le mie email. Puoi cancellarti quando vuoi.', legal: [['privacy.html', 'Privacy'], ['cookie.html', 'Cookie'], ['termini.html', 'Termini e condizioni']],
-    vat: 'P. IVA', todo: '[numero]'
+    vat: 'P. IVA', todo: '12857230010'
   };
   var a = function (h, l) { return '<a href="' + h + '">' + l + '</a>'; };
   var subs = T.sub.map(function (x) { return a(x[0], x[1]); }).join('');
@@ -60,7 +60,7 @@
     '<div id="footer-newsletter"><h4>' + T.nl + '</h4><p>' + T.nlText + '</p>' +
     '<form class="form" data-form="newsletter"><input type="text" name="name" placeholder="' + T.name + '" required><input type="email" name="email" placeholder="' + T.email + '" required><button class="btn btn--noarrow" type="submit">' + T.join + '</button></form>' +
     '<p class="form-msg">' + T.thanks + '</p><p class="form-note">' + T.note + ' ' + a(T.legal[0][0], 'Privacy policy') + '</p></div>' +
-    '</div><div class="footer-bottom"><span>© <span id="year">2026</span> The Good Space · Flavia Ventura · ' + T.vat + ' <span class="todo">' + T.todo + '</span></span>' +
+    '</div><div class="footer-bottom"><span>© <span id="year">2026</span> The Good Space · Flavia Ventura · ' + T.vat + ' ' + T.todo + '</span>' +
     '<span>' + T.legal.map(function (x) { return a(x[0], x[1]); }).join(' · ') + '</span></div></div></footer>';
   header = header.replace('href="' + page + '"', 'href="' + page + '" class="active"');
   document.body.insertAdjacentHTML('afterbegin', header);
