@@ -487,3 +487,14 @@ strong { font-weight: 600; color: var(--ink); }
 .split__img--grain img { filter: saturate(.82) contrast(.93) sepia(.08) brightness(1.02); }
 .split__img--grain::after { content: ""; position: absolute; inset: 0; border-radius: 200px 200px var(--radius) var(--radius); pointer-events: none; opacity: .28; mix-blend-mode: overlay;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+/* corsivi dentro il testo: stessa grandezza del testo intorno */
+p .accent, li .accent, .lead .accent, p em.accent { font-family: inherit; font-size: 1em; font-weight: 600; line-height: inherit; letter-spacing: 0; }
+/* foto larga dentro una sezione */
+.inline-photo { margin: 2.4rem 0 0; }
+.inline-photo img { width: 100%; height: 420px; object-fit: cover; border-radius: var(--radius); display: block; }
+.inline-photo figcaption { font-size: .85rem; color: var(--muted); margin-top: .6rem; }
+@media (max-width: 760px) { .inline-photo img { height: 240px; } }
+/* footer: onda morbida al posto dell'angolo tondo */
+.site-footer { border-radius: 0; position: relative; margin-top: 0; z-index: 2; }
+.site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: -69px; height: 70px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 70 L0 38 C 240 6 480 6 720 30 C 960 54 1200 58 1440 22 L1440 70 Z' fill='%2399A2D6'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat; }
